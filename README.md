@@ -1,16 +1,21 @@
-## Hi there 👋
+# Hi, I'm Mansi! 👋
+🎓 Electronics and Computer Engineering Student
 
-<!--
-**mansisathavara1212/mansisathavara1212** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm interested in software development, fintech, and building practical technology solutions.
 
-Here are some ideas to get you started:
+### 💻 Technical Skills
+- **Languages:** Python, Java, C, C++
+- **Database:** SQL, PL/SQL
+- **Tools:** Git, GitHub
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🚀 Areas of Interest
+- Software Development
+- FinTech
+- Embedded Systems
+- UI/UX Design
+
+### 📌 Projects
+Coming soon! I'm currently building and documenting my projects.
+
+### 📫 Connect with me
+- GitHub: [@mansisathavara1212](https://github.com/mansisathavara1212)
